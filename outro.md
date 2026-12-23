@@ -6,4 +6,6 @@ If this saved your day, a star helps the next person find it.
 
 ---
 
+**The BOX² Studio team:** Babouche (founder, lead developer) · killian.maro (co-lead developer) · slimecarlate (CMO) · SirMacFrog (designer) · lilayo (administrator)
+
 Made by [BOX² Studio](https://github.com/Babouche06610). Also: [errors-explained](https://github.com/Babouche06610/errors-explained) · [Discord](https://discord.gg/krqDb83zG6) · [Support us](https://buymeacoffee.com/box2studio) · MIT license
